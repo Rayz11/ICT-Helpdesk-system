@@ -1,0 +1,178 @@
+/* Custom styles for ICT Helpdesk System */
+
+/* Custom color scheme */
+:root {
+    --primary-color: #2c3e50; /* Dark blue-gray */
+    --secondary-color: #34495e; /* Slightly lighter blue-gray */
+    --accent-color: #3498db; /* Bright blue */
+    --success-color: #27ae60; /* Green */
+    --warning-color: #f39c12; /* Orange */
+    --danger-color: #e74c3c; /* Red */
+    --light-bg: #ecf0f1; /* Light gray background */
+    --dark-text: #2c3e50; /* Dark text */
+    --light-text: #7f8c8d; /* Light text */
+}
+
+/* Hero section */
+.hero-section {
+    background: var(--primary-color);
+    border-radius: 0.5rem;
+    color: white;
+}
+
+/* Card styling */
+.card {
+    border: 1px solid #e1e8ed;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.card-header {
+    background-color: var(--light-bg);
+    border-bottom: 1px solid #e1e8ed;
+    color: var(--dark-text);
+    font-weight: 600;
+}
+
+/* Button styling */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.btn-success {
+    background-color: var(--success-color);
+    border-color: var(--success-color);
+}
+
+.btn-warning {
+    background-color: var(--warning-color);
+    border-color: var(--warning-color);
+}
+
+.btn-danger {
+    background-color: var(--danger-color);
+    border-color: var(--danger-color);
+}
+
+/* Status badges */
+.badge {
+    font-size: 0.75em;
+    padding: 0.375rem 0.75rem;
+    border-radius: 0.25rem;
+}
+
+.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.bg-success {
+    background-color: var(--success-color) !important;
+}
+
+.bg-warning {
+    background-color: var(--warning-color) !important;
+}
+
+.bg-info {
+    background-color: var(--accent-color) !important;
+}
+
+.bg-danger {
+    background-color: var(--danger-color) !important;
+}
+
+/* Priority indicators */
+.priority-urgent {
+    border-left: 4px solid var(--danger-color);
+}
+
+.priority-high {
+    border-left: 4px solid var(--warning-color);
+}
+
+.priority-medium {
+    border-left: 4px solid var(--accent-color);
+}
+
+.priority-low {
+    border-left: 4px solid var(--light-text);
+}
+
+/* Form controls */
+.form-control {
+    border: 1px solid #bdc3c7;
+    border-radius: 0.375rem;
+}
+
+.form-control:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+}
+
+/* Navigation */
+.navbar {
+    background-color: var(--primary-color) !important;
+    border-bottom: 3px solid var(--accent-color);
+}
+
+.navbar-brand {
+    color: white !important;
+    font-weight: 600;
+}
+
+.navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.navbar-nav .nav-link:hover {
+    color: white !important;
+}
+
+/* Table styling */
+.table {
+    color: var(--dark-text);
+}
+
+.table thead th {
+    background-color: var(--light-bg);
+    border-bottom: 2px solid var(--accent-color);
+    color: var(--dark-text);
+    font-weight: 600;
+}
+
+/* Comment styling */
+.comment-internal {
+    background-color: rgba(243, 156, 18, 0.1);
+    border-left: 4px solid var(--warning-color);
+}
+
+.comment-public {
+    background-color: rgba(52, 152, 219, 0.1);
+    border-left: 4px solid var(--accent-color);
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 2rem 1rem;
+    }
+
+    .card {
+        margin-bottom: 1rem;
+    }
+}
